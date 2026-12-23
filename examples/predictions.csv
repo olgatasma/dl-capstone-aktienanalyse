@@ -1,0 +1,5 @@
+trading_day,ticker,modell,seed,prob_up,pred,abstain
+2021-03-01,AAPL,lstm_kurse,0,0.52,1,1
+2021-03-01,AAPL,lstm_kurse_text,0,0.61,1,0
+2021-03-01,MSFT,lstm_kurse,0,0.48,0,1
+2021-03-01,MSFT,lstm_kurse_text,0,0.37,0,0

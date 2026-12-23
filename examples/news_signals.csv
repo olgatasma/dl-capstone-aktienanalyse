@@ -1,0 +1,4 @@
+trading_day,ticker,n_news,sent_mean,sent_pos_share,sent_neg_share,news_ids
+2021-03-01,AAPL,3,0.41,0.67,0.00,"n101;n102;n107"
+2021-03-01,MSFT,1,-0.20,0.00,1.00,"n110"
+2021-03-02,AAPL,2,0.05,0.50,0.50,"n121;n125"

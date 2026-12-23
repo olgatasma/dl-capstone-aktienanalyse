@@ -1,0 +1,27 @@
+# Zentrale Einstellungen. Alle Teile lesen diese Datei, niemand schreibt Zeiträume fest in den Code.
+
+zeitraum:
+  train: ["2018-01-01", "2020-12-31"]
+  val:   ["2021-01-01", "2021-12-31"]
+  test:  ["2022-01-01", "2023-12-31"]   # erst in Phase 4 und nur einmal auswerten
+
+markt:
+  kalender: "XNYS"            # New York Stock Exchange
+  zeitzone: "America/New_York"
+  index_ticker: "^GSPC"       # S&P 500 für die Überrendite
+
+ziel:
+  horizont_tage: 1            # Überrendite am nächsten Handelstag
+  art: "richtung"             # 1 = besser als der Index, 0 = schlechter
+
+aktien:
+  max_unternehmen: 30         # die Firmen mit den meisten Nachrichten
+
+modell:
+  fenster_tage: 20            # LSTM schaut auf die letzten 20 Handelstage
+  seeds: [0, 1, 2]
+
+pfade:
+  roh: "data/raw"
+  verarbeitet: "data/processed"
+  ergebnisse: "results"

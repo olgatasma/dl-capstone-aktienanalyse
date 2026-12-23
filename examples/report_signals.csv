@@ -1,0 +1,3 @@
+trading_day,ticker,filing_type,risiko_neu,umsatz_veraenderung,ton_llm,quelle
+2021-03-01,MSFT,8-K,0,,0.2,"0001193125-21-000001 Item 2.02"
+2021-03-02,AAPL,10-Q,1,0.21,-0.1,"0000320193-21-000010 Part I Item 1A"
