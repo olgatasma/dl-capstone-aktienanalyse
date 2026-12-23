@@ -88,3 +88,23 @@ Rohdaten (`data/`), Modelldateien und Volltexte von Nachrichten sind **nicht** i
 | 4. Test und Begründung | 16.01. |
 | 5. Bericht und Präsentation | 22.01. |
 | Abgabe | 24.01. |
+
+## Was liegt wo (Olga: 23.12.2026)
+
+| Ordner | Inhalt | Wer |
+|---|---|---|
+| `configs/` | config.yaml mit Zeiträumen, Seeds und Pfaden, bitte keine Daten fest in den Code schreiben | alle |
+| `src/common/` | Sachen, die alle brauchen: Handelstag-Zuordnung, Laden/Speichern, Config | alle |
+| `src/prices/` | Indexmitglieder und Kurse laden, Renditen und Zielgröße | Teil 1 |
+| `src/model/` | Baselines und LSTM | Teil 1 |
+| `src/eval/` | Kennzahlen und Tests | Teil 1 |
+| `src/news/` | FNSPID, Firmenerkennung, FinBERT mit LoRA | Teil 2 |
+| `src/reports/` | SEC-Berichte, RAG, Begründungen | Teil 3 |
+| `notebooks/` | ein Notebook pro Teil, Nummer = Reihenfolge | jeder seins |
+| `app/` | Streamlit-Demo | Teil 3 |
+| `examples/` | kleine Beispieldateien mit ausgedachten Werten, damit wir parallel anfangen können | alle |
+| `tests/` | Tests für die Handelstag-Regel, mit `pytest` starten | alle |
+| `scripts/` | Aufgabenliste und Skript für die Issues | alle |
+| `data/` | bleibt lokal, kommt nicht ins Repo | alle |
+
+Die Dateien in src/ sind am Anfang nur Vorlagen mit TODO. Jeder füllt seine eigenen aus.
