@@ -1,5 +1,5 @@
 # Capstone Deep Learning: Aktienanalyse
-
+test olga
 > **Hinweis:** Nur Simulation, kein echtes Geld, **keine Anlageberatung**.
 
 Team: Abdullah Bayram Tayar, Hamza Tayar, Olga Tasmali
