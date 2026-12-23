@@ -1,0 +1,29 @@
+# Daten und Schlüssel
+data/*
+!data/README.md
+.env
+*.key
+
+# Modelle und Caches
+models/
+*.pt
+*.pth
+*.bin
+*.safetensors
+.cache/
+hf_cache/
+mlruns/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# System
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
