@@ -71,9 +71,11 @@ Rohdaten (`data/`), Modelldateien und Volltexte von Nachrichten sind **nicht** i
 
 ## Regeln im Team
 
-- `main` ist geschützt, Änderungen nur per Pull Request mit kurzem Review
-- Branches pro Aufgabe, z. B. `teil1-lstm`, `teil2-finbert`, `teil3-rag`
-- Jede Aufgabe ist ein GitHub-Issue (siehe `scripts/issues.md`)
+- Direkt auf `main` pushen, aber vorher immer erst Sync/Pull machen
+- Jeder arbeitet nur in seinen eigenen Ordnern, gemeinsame Dateien (`configs/`, README, `src/common/`) nur nach kurzer Absprache ändern
+- Keine Dateien der anderen überschreiben, nur eigene ergänzen
+- Vor dem Arbeiten mit der KI immer die aktuelle ZIP von `main` nehmen
+- Aufgaben stehen in `scripts/issues.md`, erledigte Punkte dort abhaken
 - Notebooks vor dem Commit mit Restart & Run All durchlaufen lassen
 - Testzeitraum erst in Phase 4 und nur einmal auswerten
 - Normalisierung nur auf Trainingsdaten berechnen, Daten nie zufällig über die Zeit mischen
